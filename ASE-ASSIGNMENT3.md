@@ -26,3 +26,21 @@ TEXT TO SPEECH GET ZIPCODE
 TEXT TO SPEECH AUDIO OF ZIPCODE
 
 ![](https://github.com/Sansowj24/ASE-assignment3/blob/master/documentation/zipspeech.PNG)
+
+3. WIREFRAMES
+
+1. LOGIN PAGE WIREFRAME
+
+![WF1](https://github.com/Sansowj24/ASE-assignment3/blob/master/documentation/WFlogin.PNG)
+
+API PAGE WIREFRAME 
+
+![api](https://github.com/Sansowj24/ASE-assignment3/blob/master/documentation/WFapis.PNG)
+
+TEXT-TO-SPEECH WIREFRAME
+
+![ts](https://github.com/Sansowj24/ASE-assignment3/blob/master/documentation/WFtts.PNG)
+
+FACE DETECTION WIREFRAME
+
+![fd](https://github.com/Sansowj24/ASE-assignment3/blob/master/documentation/WFfd.PNG)
